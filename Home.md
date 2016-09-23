@@ -1,1 +1,3 @@
-Welcome to the untitled wiki!
+Nothing here really....
+
+[Ideas page](Ideas)
